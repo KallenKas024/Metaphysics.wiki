@@ -49,3 +49,9 @@ print(dimension == "solar_system") --cosmic horizon的太空
 ```
 ### coordinate.getAbsoluteCoordinates()
 > 返回电脑自身坐标
+```
+selfPos = coordinate.getAbsoluteCoordinates()
+print("computerPos_x="..selfPos.x)
+print("computerPos_y="..selfPos.y)
+print("computerPos_z="..selfPos.z)
+```
