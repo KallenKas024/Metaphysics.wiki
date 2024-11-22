@@ -17,6 +17,26 @@ for k, v in pairs(players) do
     print("pose="..v.pose)
 end
 ```
+### coordinate.getEntities(int)
+> 获取范围内的所有实体, 所有生物，掉落物，create的强力胶结构，甚至是射出去的炮弹
+> --非常不推荐使用该方法，性能开销大。
+```
+entities = coordinate.getEntities()
+for k, v in pairs(entities) do
+    print("x="..v.x)
+    print("y="..v.y)
+    print("z="..v.z)
+    print("name="..v.name)
+    print("uuid="..v.uuid)
+    print("viewVector.x="..v.raw_euler_x)
+    print("viewVector.y="..v.raw_euler_x)
+    print("viewVector.z="..v.raw_euler_x)
+    print("pitch="..v.pitch)
+    print("yaw="..v.yaw)
+end
+```
+### coordinate.getEntitiesAll(int)
+> 和getEntities一样，但这个方法不管目标是否能够看见天空。
 
 ### coordinate.getShips(int)
 > 获取范围内的vs实体 范围(0-2500), 不会扫到 看不见天空 的目标，比如洞穴或者室内的目标
