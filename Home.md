@@ -55,3 +55,10 @@ print("computerPos_x="..selfPos.x)
 print("computerPos_y="..selfPos.y)
 print("computerPos_z="..selfPos.z)
 ```
+
+### coordinate.getBlock(x, y, z)
+> 返回指定位置的方块命名空间
+```
+targetBlock = coordinate.getBlock(50, 66, 20)
+print("block="..targetBlock)
+```
