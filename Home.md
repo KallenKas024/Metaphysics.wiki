@@ -17,6 +17,25 @@ for k, v in pairs(players) do
     print("pose="..v.pose)
 end
 ```
+
+### coordinate.getMonster(int)
+> 获取范围内的怪物, 不会扫到看不见天空的目标
+```
+monsters = coordinate.getMonster(256)
+for k, v in pairs(monsters) do
+    print("x="..v.x)
+    print("y="..v.y)
+    print("z="..v.z)
+    print("name="..v.name)
+    print("uuid="..v.uuid)
+    print("displayName="..v.displayName)
+    print("health="..v.health)
+    print("maxHealth="..v.maxHealth)
+    print("viewVector.z="..v.viewVector.z)
+    print("armor="..v.armor)
+end
+```
+
 ### coordinate.getEntities(int)
 > 获取范围内的所有实体, 所有生物，掉落物，create的强力胶结构，甚至是射出去的炮弹
 > --非常不推荐使用该方法，性能开销大。
