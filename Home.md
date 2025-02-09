@@ -61,7 +61,7 @@ end
 > 获取范围内的vs实体 范围(0-2500), 不会扫到 看不见天空 的目标，比如洞穴或者室内的目标
 ```
 ships = coordinate.getShips(2500)
-for k, v in pairs(players) do
+for k, v in pairs(ships) do
     print("x="..v.x)
     print("y="..v.y)
     print("z="..v.z)
